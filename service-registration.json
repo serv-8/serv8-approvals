@@ -15,8 +15,13 @@
         "status": "published",
         "auth_mode": "staff",
         "oauth_defaults": {
-          "grant_types": ["authorization_code", "refresh_token"],
-          "response_types": ["code"],
+          "grant_types": [
+            "authorization_code",
+            "refresh_token"
+          ],
+          "response_types": [
+            "code"
+          ],
           "token_endpoint_auth_method": "none",
           "scopes": [
             "openid",
@@ -24,7 +29,9 @@
             "email",
             "offline_access",
             "serv8:agent:gate:read",
-            "serv8:agent:gate:decide"
+            "serv8:agent:gate:decide",
+            "serv8:secops:incident:read",
+            "serv8:secops:containment:propose"
           ],
           "consent_required": false
         }
