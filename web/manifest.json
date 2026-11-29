@@ -1,0 +1,12 @@
+{
+  "name": "Serv8:Approvals",
+  "short_name": "Serv8:Approvals",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3D7EA6",
+  "theme_color": "#3D7EA6",
+  "description": "Serv8 - human decision queue - parked agent gates, CAB approvals, containment approvals",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": []
+}

@@ -1,0 +1,34 @@
+{
+  "vertical": "serv8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "approvals",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Serv8:Approvals",
+        "app_slug": "serv8-approvals",
+        "description": "The human decision queue: every agent action parked by a gate, why it parked (confidence, spend or risk class), who may claim it, when it is due, and the recorded approve/refuse/delegate decision. The process owner decides; the proposing agent never can.",
+        "backend_url": "",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "auth_mode": "staff",
+        "oauth_defaults": {
+          "grant_types": ["authorization_code", "refresh_token"],
+          "response_types": ["code"],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "openid",
+            "profile",
+            "email",
+            "offline_access",
+            "serv8:agent:gate:read",
+            "serv8:agent:gate:decide"
+          ],
+          "consent_required": false
+        }
+      }
+    }
+  ]
+}
