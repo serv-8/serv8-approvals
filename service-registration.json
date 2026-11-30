@@ -34,7 +34,8 @@
             "serv8:secops:containment:propose"
           ],
           "consent_required": false
-        }
+        },
+        "allow_signup": false
       }
     }
   ]
