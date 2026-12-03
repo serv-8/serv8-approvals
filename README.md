@@ -1,5 +1,7 @@
 # Serv8:Approvals - Human Decision Queue App
 
+**Website: [serv.sentin8.dev](https://serv.sentin8.dev/)** - the product pages, the design of record per service, and the security model.
+
 ## Summary
 
 Serv8:Approvals is the human-decision surface for the serv8 gate ledger: every
